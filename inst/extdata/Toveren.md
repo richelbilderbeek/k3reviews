@@ -2,8 +2,8 @@
 
  * Category: ethics
  * Formations: 
-    * [KKK](Kkk.md) (on the CD 'Tele-Romeo')
-    * [HKM](Hkm.md) (on the CD '1000 Luchtballonnen')
+    * [KKK](https://github.com/richelbilderbeek/k3reviews/wiki/KKK) (on the CD 'Tele-Romeo')
+    * [HKM](https://github.com/richelbilderbeek/k3reviews/wiki/HKM) (on the CD '1000 Luchtballonnen')
  * Richel's rating: 8/10 (KKK) and 8/10 (HKM)
  * Richel's favorite lyric: 'Met een mooie glimlach of een lief gebaar, worden al jouw dromen waar'
 

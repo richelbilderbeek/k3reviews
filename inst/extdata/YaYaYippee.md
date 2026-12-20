@@ -2,8 +2,8 @@
 
  * Category: party
  * Formations: 
-    * [KKK](Kkk.md) (on the CD 'Ya Ya Yippee')
-    * [HKM](Hkm.md) (on the CD '1000 Luchtballonnen')
+    * [KKK](https://github.com/richelbilderbeek/k3reviews/wiki/KKK) (on the CD 'Ya Ya Yippee')
+    * [HKM](https://github.com/richelbilderbeek/k3reviews/wiki/HKM) (on the CD '1000 Luchtballonnen')
  * Richel's rating: 9/10 (KKK) and 8.5/10 (HKM)
  * Richel's favorite lyric: 'dan zou je denken dat de wereld voor het eerst een dag vrijaf heeft'
 

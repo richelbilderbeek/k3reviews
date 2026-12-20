@@ -55,7 +55,7 @@ None yet
 
 In this song K3 sings about a fictional K3 world where everything is jolly good fun.
 
-This theme is typical for K3, with other examples songs like [Lollipopland](Lollipopland.md) and [Lila Liedjesland](LilaLiedjesland.md).
+This theme is typical for K3, with other examples songs like Lollipopland and [Lila Liedjesland](LilaLiedjesland.md).
 
 I am totally unimpressed by just mentioning that people should all be happy. Both lyrics and melody is uninspired.
 

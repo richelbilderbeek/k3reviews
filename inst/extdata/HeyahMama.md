@@ -81,7 +81,7 @@ In this song, K3 describes about mutual love. The verses are cheerful,
 the chorus is cheerful as well.
 
 Personally, I love this song! In other reviews I write I dislike the use
-[jabbertalk](Jabbertalk.md) ('Heyah mama' has no meaning) and I do think the chorus is
+[jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) ('Heyah mama' has no meaning) and I do think the chorus is
 repeated just a bit too often. But this is all outweighed by the
 cheerful and naughty lyrics. K3 portrays themselves as women that like
 to love and make love, without any form of complexity. This is in my

@@ -1,7 +1,7 @@
 # Aliyee
 
  * Category: ?
- * Formation: [HKM](Hkm.md) (on the CD 'Ushuaia')
+ * Formation: [HKM](https://github.com/richelbilderbeek/k3reviews/wiki/HKM) (on the CD 'Ushuaia')
  * Richel's rating: 5/10 (HKM)
  * Richel's  favorite lyric: 'Ik ga los waar ik ook sta'
 
@@ -74,12 +74,12 @@ None yet.
 
 This is a K3 'battle song' to have a party.
 
-I dislike this [nonsensical title](NonsensicalTitles.md), just like other 
-[nonsensical title](NonsensicalTitles.md). I hoped K3 would grow out of this habit
+I dislike this [nonsensical title](https://github.com/richelbilderbeek/k3reviews/wiki/nonsensical_title), just like other 
+[nonsensical title](https://github.com/richelbilderbeek/k3reviews/wiki/nonsensical_title). I hoped K3 would grow out of this habit
 of producing nonsense.
 
 The theme of the song is close to [MaMaSe](MaMaSe.md) and
-[Kuma He](KumeHe.md) (some other [nonsensical titles](NonsensicalTitles.md))
+[Kuma He](KumaHe.md) (some other [nonsensical titles](https://github.com/richelbilderbeek/k3reviews/wiki/nonsensical_title))
 and I have never been impressed by developing own 'languages' (I am sure
 they did not work out a complete dictionary nor grammar), except when 
 that language has a clear purpose, like Esperanto.

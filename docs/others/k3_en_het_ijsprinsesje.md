@@ -2,8 +2,8 @@
 
 ![](https://raw.githubusercontent.com/richelbilderbeek/k3reviews/main/pics/K3EnHetIjsprinsesje.jpg)
 
- * [Trouwen](https://github.com/richelbilderbeek/k3reviews/blob/main/inst/extdata/Trouwen.md)
- * TODO [Etiquetterap](https://github.com/richelbilderbeek/k3reviews/blob/main/inst/extdata/Etiquetterap.md)
- * TODO [Cake met chocolade](https://github.com/richelbilderbeek/k3reviews/blob/main/inst/extdata/CakeMetChocolade.md)
- * [Meisje in de Spiegel](https://github.com/richelbilderbeek/k3reviews/blob/main/inst/extdata/MeisjeInDeSpiegel.md)
- * TODO [Betoverd](https://github.com/richelbilderbeek/k3reviews/blob/main/inst/extdata/Betoverd.md)
+ * [Trouwen](../songs/Trouwen.md)
+ * TODO Etiquetterap
+ * TODO Cake met chocolade
+ * [Meisje in de Spiegel](../songs/MeisjeInDeSpiegel.md)
+ * TODO Betoverd

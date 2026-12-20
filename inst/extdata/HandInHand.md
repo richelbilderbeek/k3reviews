@@ -59,7 +59,7 @@ This song is about picking up the pace of life again.
 It sounds a bit like a Christian communion song. The
 rhythm as dull. 
 
-No idea what the African [jabbertalk](Jabbertalk.md) in the back
+No idea what the African [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) in the back
 is for. It has no purpose and I dislike it.
 
 If this song should give you the strength to get at ease

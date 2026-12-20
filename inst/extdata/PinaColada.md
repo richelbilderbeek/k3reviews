@@ -93,10 +93,10 @@ I look forward to the day I find out what is bursting ('je strand[something] sta
 
 I think the song has a high density of choruses, with just two verses. This is typical for the 
 K3 party songs, like for example [Aliyee](Aliyee.md), [Oya Lele](OyaLele.md), [Loko Le](LokoLe.md) or [MaMaSe](MaMaSe.md).
-Note how those former party songs all have [nonsensical titles](NonsensicalTitles.md), where
+Note how those former party songs all have [nonsensical titles](https://github.com/richelbilderbeek/k3reviews/wiki/nonsensical_title), where
 this song has a reasonable title.
 
-The intro is full of [jabbertalk](Jabbertalk.md), which I don't like. I think [jabbertalk](Jabbertalk.md) is just stupid.
+The intro is full of [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk), which I don't like. I think [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) is just stupid.
 Would they do this to attract younger children, and assuming kids think it is funny? What I do think is funny:
 at 0:08 (8 seconds) the word 'Bazoeka' [1] (English: bazooka, a type of gun) is spoken.
 

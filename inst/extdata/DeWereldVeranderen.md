@@ -75,8 +75,8 @@ In this song K3 sings about life being beautiful, everybody having a nice charac
 
 That sounds all good, but it ends up as a very dull boring song, probably due to a very boring melody. 
 I think mentioning 'someone above' [1] is a big dissonant.
-I am very happy there is no [jabbertalk](Jabbertalk.md) in this song, I have the feeling it was cut out,
-as it would fit in as well as all other occassions of [jabbertalk](Jabbertalk.md).
+I am very happy there is no [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) in this song, I have the feeling it was cut out,
+as it would fit in as well as all other occassions of [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk).
 
 With some more effort, this could have been a great song...
 
