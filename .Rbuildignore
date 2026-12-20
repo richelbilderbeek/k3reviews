@@ -1,6 +1,5 @@
 ^tmp\.Rproj$
 ^\.Rproj\.user$
-^\.travis\.yml$
 ^pics$
 ^scripts$
 ^LICENSE$
