@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap");
+
+/* A bubblegum-pop theme for reviews of K3 songs:
+   pink and purple, a disco gradient, sparkles and album covers on display. */
+
+:root {
+  --k3_pink: #ff3fa4;
+  --k3_deep_pink: #d6006f;
+  --k3_purple: #7b2cbf;
+  --k3_yellow: #ffd60a;
+  --k3_light_pink: #fff0f8;
+
+  --md-primary-fg-color: var(--k3_deep_pink);
+  --md-primary-fg-color--light: var(--k3_pink);
+  --md-primary-fg-color--dark: #a3005a;
+  --md-accent-fg-color: var(--k3_purple);
+  --md-typeset-a-color: var(--k3_purple);
+}
+
+/* Header and footer: a pink-to-purple disco gradient */
+.md-header,
+.md-tabs {
+  background: linear-gradient(90deg, var(--k3_deep_pink) 0%, var(--k3_pink) 45%, var(--k3_purple) 100%);
+}
+.md-footer {
+  background: linear-gradient(90deg, var(--k3_purple) 0%, var(--k3_deep_pink) 100%);
+}
+
+/* A soft pink page with tiny sparkles in the background */
+body {
+  background-color: var(--k3_light_pink);
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255, 214, 10, 0.35) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 70% 80%, rgba(123, 44, 191, 0.25) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 85% 15%, rgba(255, 63, 164, 0.3) 0 1.5px, transparent 2px);
+  background-size: 140px 140px, 190px 190px, 230px 230px;
+}
+.md-main,
+.md-content {
+  background: transparent;
+}
+.md-content__inner {
+  background: #ffffff;
+  border-radius: 1.2rem;
+  padding: 1rem 1.6rem 1.6rem;
+  box-shadow: 0 0.4rem 1.6rem rgba(214, 0, 111, 0.12);
+}
+
+/* Playful headings */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: "Fredoka", var(--md-text-font-family), sans-serif;
+  font-weight: 600;
+}
+.md-typeset h1 {
+  color: var(--k3_deep_pink);
+  font-size: 2.2em;
+}
+/* Each album title gets a sparkle */
+.md-typeset h2 {
+  color: var(--k3_purple);
+  border-bottom: 3px dotted var(--k3_pink);
+  padding-bottom: 0.2em;
+}
+.md-typeset h2::before {
+  content: "\2728\00a0"; /* sparkles */
+}
+
+/* Album covers: like a record sleeve propped up on a shelf */
+.md-typeset img[src*="pics/"]:not([src*="Codecov"]) {
+  display: block;
+  max-width: 260px;
+  border-radius: 0.6rem;
+  border: 5px solid #ffffff;
+  box-shadow: 0 0.5rem 1.2rem rgba(123, 44, 191, 0.35);
+  transform: rotate(-2deg);
+  transition: transform 0.25s ease;
+}
+.md-typeset img[src*="pics/"]:not([src*="Codecov"]):hover {
+  transform: rotate(0deg) scale(1.04);
+}
+
+/* Song lists: a music note instead of a bullet */
+.md-typeset ul li {
+  list-style: none;
+  position: relative;
+}
+.md-typeset ul li::before {
+  content: "\266A"; /* music note */
+  color: var(--k3_pink);
+  position: absolute;
+  left: -1.2em;
+  font-weight: bold;
+}
+/* Do not put music notes in the navigation or table of contents */
+.md-nav ul li::before {
+  content: none;
+}
+
+/* Links: a highlighter-pen underline */
+.md-typeset a {
+  text-decoration: none;
+  background-image: linear-gradient(transparent 65%, rgba(255, 214, 10, 0.55) 65%);
+}
+.md-typeset a:hover {
+  color: var(--k3_deep_pink);
+}
+
+/* Tables (like the functions overview) in pop colours */
+.md-typeset table:not([class]) th {
+  background: var(--k3_purple);
+  color: #ffffff;
+}
+.md-typeset table:not([class]) th a {
+  color: #ffffff;
+  background-image: none;
+}
+.md-typeset table:not([class]) tr:nth-child(even) td {
+  background: var(--k3_light_pink);
+}
+
+/* Dark mode: same idea, darker stage */
+[data-md-color-scheme="slate"] body {
+  background-color: #1d0f24;
+}
+[data-md-color-scheme="slate"] .md-content__inner {
+  background: #2a1433;
+}
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: var(--k3_pink);
+}
+[data-md-color-scheme="slate"] .md-typeset h2 {
+  color: #c79bff;
+}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tr:nth-child(even) td {
+  background: #3a1d45;
+}

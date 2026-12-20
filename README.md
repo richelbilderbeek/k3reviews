@@ -2,16 +2,16 @@
 
 [Go to the nicely rendered website](https://richelbilderbeek.github.io/k3reviews/).
 
-Branch   |[GitHub Actions](https://github.com/richelbilderbeek/k3reviews/actions)                                     |[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)|[![Codecov logo](pics/Codecov.png)](https://www.codecov.io)
----------|------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-`master` |![R-CMD-check](https://github.com/richelbilderbeek/k3reviews/workflows/R-CMD-check/badge.svg?branch=master) |[![Build Status](https://travis-ci.org/richelbilderbeek/k3reviews.svg?branch=master)](https://travis-ci.org/richelbilderbeek/k3reviews)|[![codecov.io](https://codecov.io/github/richelbilderbeek/k3reviews/coverage.svg?branch=master)](https://codecov.io/github/richelbilderbeek/k3reviews/branch/master)
-`develop`|![R-CMD-check](https://github.com/richelbilderbeek/k3reviews/workflows/R-CMD-check/badge.svg?branch=develop)|[![Build Status](https://travis-ci.org/richelbilderbeek/k3reviews.svg?branch=develop)](https://travis-ci.org/richelbilderbeek/k3reviews)|[![codecov.io](https://codecov.io/github/richelbilderbeek/k3reviews/coverage.svg?branch=develop)](https://codecov.io/github/richelbilderbeek/k3reviews/branch/develop)
+Branch   |[GitHub Actions](https://github.com/richelbilderbeek/k3reviews/actions)                                     |[![Codecov logo](pics/Codecov.png)](https://www.codecov.io)
+---------|------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+`main`   |![R-CMD-check](https://github.com/richelbilderbeek/k3reviews/workflows/R-CMD-check/badge.svg?branch=main) |[![codecov.io](https://codecov.io/github/richelbilderbeek/k3reviews/coverage.svg?branch=main)](https://codecov.io/github/richelbilderbeek/k3reviews/branch/main)
+`develop`|![R-CMD-check](https://github.com/richelbilderbeek/k3reviews/workflows/R-CMD-check/badge.svg?branch=develop)|[![codecov.io](https://codecov.io/github/richelbilderbeek/k3reviews/coverage.svg?branch=develop)](https://codecov.io/github/richelbilderbeek/k3reviews/branch/develop)
 
 Reviews of all K3 songs by adult K3 fans.
 
 # Dromen
 
-![Dromen](pics/Dromen.jpg)
+![Dromen](pics/Dromen.jpeg)
 
  * [1. Altijd Blijven Dromen](inst/extdata/AltijdBlijvenDromen.md)
  * [2. Jij Bent Mooi](inst/extdata/JijBentMooi.md)

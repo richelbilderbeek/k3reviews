@@ -2,7 +2,12 @@
 site_name = "k3reviews"
 site_url = "https://richelbilderbeek.github.io/k3reviews/"
 repo_url = "https://github.com/richelbilderbeek/k3reviews"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
+
+# The bubblegum-pop theme
+extra_css = [
+  "stylesheets/k3.css",
+]
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
@@ -11,16 +16,44 @@ extra_javascript = [
 
 nav = [
   { "Start" = "README.md" },
+  { "CDs" = [
+    { "Dromen" = "cds/dromen.md" },
+    { "Roller Disco" = "cds/roller_disco.md" },
+    { "Lovecruise" = "cds/lovecruise.md" },
+    { "Ushuaia" = "cds/ushuaia.md" },
+    { "10000 Luchtballonnen" = "cds/10000_luchtballonnen.md" },
+    { "Loko Le" = "cds/loko_le.md" },
+    { "Engeltjes" = "cds/engeltjes.md" },
+    { "Eyo!" = "cds/eyo.md" },
+    { "Mamasé!" = "cds/mamase.md" },
+    { "Kusjes" = "cds/kusjes.md" },
+    { "Ya Ya Yippee" = "cds/ya_ya_yippee.md" },
+    { "Kuma he" = "cds/kuma_he.md" },
+    { "Oya lélé" = "cds/oya_lele.md" },
+    { "De Wereld Rond" = "cds/de_wereld_rond.md" },
+    { "Verliefd" = "cds/verliefd.md" },
+    { "Tele-Romeo" = "cds/tele_romeo.md" },
+    { "Alle kleuren" = "cds/alle_kleuren.md" },
+    { "Parels 2000" = "cds/parels_2000.md" },
+  ] },
+  { "Others" = [
+    { "Alice in Wonderland" = "others/alice_in_wonderland.md" },
+    { "Toveren" = "others/toveren.md" },
+    { "K3 en het ijsprinsesje" = "others/k3_en_het_ijsprinsesje.md" },
+  ] },
   { "Functions" = "functions.md" },
 ]
 
 [project.theme]
 # https://zensical.org/docs/setup/basics/?h=theme#theme-variant
 variant = "classic"
-palette.primary = "orange"
+# A bubblegum-pop look, see docs/stylesheets/k3.css
+palette.primary = "pink"
+palette.accent = "purple"
+font.text = "Nunito"
 
-favicon = "r_written.svg"
-logo = "r_written.svg"
+favicon = "k3reviews_logo.svg"
+logo = "k3reviews_logo.svg"
 
 # https://zensical.org/docs/setup/language/
 language = "en"
