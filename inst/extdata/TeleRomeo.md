@@ -2,8 +2,8 @@
 
  * Category: love
  * Formations: 
-    * [KKK](Kkk.md) (on the CD 'Teleromeo')
-    * [HKM](Hkm.md) (on the CD '1000 Luchtballonnen')
+    * [KKK](https://github.com/richelbilderbeek/k3reviews/wiki/KKK) (on the CD 'Teleromeo')
+    * [HKM](https://github.com/richelbilderbeek/k3reviews/wiki/HKM) (on the CD '1000 Luchtballonnen')
  * Richel's rating: 8/10 (KKK) and 6/10 (HKM)
  * Richel's favorite lyric: 'Ik denk dat ik van je hou'
  * Mark Wiering's rating: 9/10 (KKK formation) and ?/10 (HKM formation)

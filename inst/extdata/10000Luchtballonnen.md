@@ -59,7 +59,7 @@ Dit is een modern K3-liedje, gezongen door de volledig nieuwe formatie. Het lied
 This song is about asking soldiers to quit fighting wars by attaching a letter to an air balloon.
 
 I am vey happy that this first song of the new K3 ensemble of Hanne, Klaasje and Marthe does not 
-have a nonsensical title (see [nonsensical titles](NonsensicalTitles.md) for an overview).
+have a nonsensical title (see [nonsensical titles](https://github.com/richelbilderbeek/k3reviews/wiki/nonsensical_title) for an overview).
 Too bad that good start gets spoiled by the jabbertalk at [4], 
 with -as common for K3- an African-sounding
 voice joining in muttering the usual unknown words, except for [5]. 

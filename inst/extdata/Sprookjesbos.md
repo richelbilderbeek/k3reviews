@@ -85,7 +85,7 @@ life its hardships.
 
 The first verses start of tender, with some intimate piano play. Then the song loses
 its appeal to me from the moment the first chorus starts. 
-I have never liked the use of [jabbertalk](Jabbertalk.md) in K3 songs. This song has not been
+I have never liked the use of [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) in K3 songs. This song has not been
 spared from Africanish mutterings. After this abomination, the song its lyrics are shallow:
 all that is mentioned about the imaginary forest animals are that they are
 working on throwing a party. 

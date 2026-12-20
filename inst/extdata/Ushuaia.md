@@ -87,7 +87,7 @@ Additionally, it is a fictional country where 'the children still play' [6]. As 
 property of children and I think in all countries they show this behavior. Sure, there are some child-soldiers in
 some countries, but countries in which children play are rather common.
 
-What I very much like of this song, is that there is no Africanish [jabbertalk](Jabbertalk.md). Well done!
+What I very much like of this song, is that there is no Africanish [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk). Well done!
 Instead there is some intrumental bridge with a low-fi/chiptune/retro game music theme. Although I do enjoy
 chiptune music, it feels to me like in dissonance with K3 'organicness'.
 
@@ -95,5 +95,5 @@ Concluding this review, I think most of the song is about accepting other people
 utopia. This fits the K3 philophy well. Some parts are confusing and are probably there to make the song rhyme and/or
 sound catchy. In the end, the lyrics are just fine, perhaps even bordering the uninspired. 
 The melody of the song is fresh enough to keep me interested, but does nowhere blow my mind.     
-With the [jabbertalk](Jabbertalk.md) absent, I can easily listen to this song all day (actually, I
+With the [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) absent, I can easily listen to this song all day (actually, I
 listened to this song two full days). Therefore, I grade this song an eight out of ten.

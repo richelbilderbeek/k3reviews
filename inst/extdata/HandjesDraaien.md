@@ -2,8 +2,8 @@
 
  * Category: party
  * Formations: 
-    * [JKK](Jkk.md) (on the CD 'MaMaSe')
-    * [HKM](Hkm.md) (on the CD '1000 Luchtballonnen')
+    * [JKK](https://github.com/richelbilderbeek/k3reviews/wiki/JKK) (on the CD 'MaMaSe')
+    * [HKM](https://github.com/richelbilderbeek/k3reviews/wiki/HKM) (on the CD '1000 Luchtballonnen')
  * Richel's rating: 1/10 (KKK) and 1/10 (HKM)
  * Richel's favorite lyric: none
  

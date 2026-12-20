@@ -73,7 +73,7 @@ does mention this. Additionally, the motivation behind becoming a pop
 group member is shallow: it is fun. In my opinion, this is a missed
 opportunity: one can become a member of a pop group out of
 idealism, like inspiring kids. This would fit K3 well, 
-as [De Wereld Beeft](DeWereldBeeft.md), a song about climate change 
+as De Wereld Beeft, a song about climate change 
 on the same CD, may inspire the audience to
 be more conscious about the environment.
 

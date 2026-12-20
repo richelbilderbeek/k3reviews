@@ -62,7 +62,7 @@ I wonder how many kids cry when it is raining [2,3] (please let me know if
 you did so as a kid), but I expect it to be an example of cheap rhyming.
 
 I like it when the girls sing things like 'dam dam da di da dam dam' [1]. Unlike
-[jabbertalk](Jabbertalk.md) these words are the make singing more fun and
+[jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) these words are the make singing more fun and
 have no meaning.
 
 But well, the lyrics are rather doep doe doep doe doep dull, as well as the melody,

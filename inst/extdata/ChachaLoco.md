@@ -56,6 +56,6 @@ In this song, K3 sings about that partying is the answer agains depression.
 
 K3 has a lot of advice against depression, for example [Als Het Regent](AlsHetRegent.md).
 This is a bit more of a boring song. There is this African 
-singing [jabbertalk](Jabbertalk.md) in the back. I wish he could be muted somehow.
+singing [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) in the back. I wish he could be muted somehow.
 
 Melody is dull as well.

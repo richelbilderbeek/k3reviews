@@ -1,0 +1,13 @@
+#!/bin/bash
+#
+# Copy the song reviews to the website folder,
+# so that Zensical renders each review as a page.
+#
+# The reviews stay in inst/extdata, as the R package reads them from there.
+#
+# Usage, from the root folder of this repository:
+#
+#   ./scripts/copy_songs_to_docs
+#
+mkdir -p docs/songs
+cp inst/extdata/*.md docs/songs/

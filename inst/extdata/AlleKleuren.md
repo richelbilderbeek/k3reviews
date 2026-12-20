@@ -62,12 +62,12 @@ None yet.
 
 In this song, K3 states everybody should be tolerant for skin color,
 that it is sad when people are discriminated, and that K3 will give a
-good example. In the chorus there are these [jabbertalk](Jabbertalk.md) vocals, his first word being 'Africa!'. 
+good example. In the chorus there are these [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) vocals, his first word being 'Africa!'. 
 The song has
 three moods: happy (the chorus), neutral (most verses) and sensitive
 (the verse about not being accepted).
 
 Personally, I think the lyrics are uninspired, without wit nor jokes nor
-naughtiness. The backing vocals his [jabbertalk](Jabbertalk.md) 
+naughtiness. The backing vocals his [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) 
 are in my humble opinion more of an
 irrelevancy and annoyance, than a contribution.

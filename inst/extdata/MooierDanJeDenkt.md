@@ -61,4 +61,4 @@ In this song, K3 praises the world and sweet people.
 Actually, there is not much left to say: K3 does not go into
 the topic deeply, actually not at all. 
 
-Simple and sweet song, with music similar to [Verlegen Vlindertje](VerlegenVlindertje.md)
+Simple and sweet song, with music similar to Verlegen Vlindertje

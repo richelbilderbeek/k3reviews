@@ -9,6 +9,8 @@ on:
     paths:
       - .github/workflows/create_zensical_website.yaml
       - 'docs/**'
+      - 'inst/extdata/**'
+      - scripts/copy_songs_to_docs
       - zensical.toml
 
 permissions:
@@ -29,6 +31,7 @@ jobs:
         with:
           python-version: 3.x
       - run: pip install zensical
+      - run: ./scripts/copy_songs_to_docs
       - run: zensical build --clean --strict
       - uses: actions/upload-pages-artifact@v4
         with:

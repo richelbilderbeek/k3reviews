@@ -60,4 +60,4 @@ None yet.
 
 None yet.
 
-[Nonsensical title](NonsensicalTitles.md), [nonsensical words](NonsensicalWords.md) and a totally nonsensical song. I think clown Boemba even thinks he is to mature for this.
+[Nonsensical title](https://github.com/richelbilderbeek/k3reviews/wiki/nonsensical_title), [nonsensical words](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) and a totally nonsensical song. I think clown Boemba even thinks he is to mature for this.

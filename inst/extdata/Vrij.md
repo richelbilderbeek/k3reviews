@@ -64,7 +64,7 @@ None yet.
 
 In this song K3 describes the joy of the arrival of summer, combined with being happy about a boy.
 
-For me, it has always been a complete mystery what the [jabbertalk](Jabbertalk.md) adds to the song.
+For me, it has always been a complete mystery what the [jabbertalk](https://github.com/richelbilderbeek/k3reviews/wiki/jabbertalk) adds to the song.
 I just think it is dumb.
 
 Where the song is about getting full of energy again in summer [2], I guess this song has been
