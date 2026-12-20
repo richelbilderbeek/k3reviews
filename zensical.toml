@@ -2,7 +2,7 @@
 site_name = "k3reviews"
 site_url = "https://richelbilderbeek.github.io/k3reviews/"
 repo_url = "https://github.com/richelbilderbeek/k3reviews"
-edit_uri = "blob/main/docs/"
+edit_uri = "edit/main/docs/"
 
 # The bubblegum-pop theme
 extra_css = [
@@ -12,6 +12,8 @@ extra_css = [
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
   "javascripts/goatcounter.js",
+  # Song pages: let 'Edit this page' edit the review in inst/extdata
+  "javascripts/edit_song_links.js",
 ]
 
 nav = [
